@@ -10,7 +10,7 @@ Members: Daniel Giordano(251411924), Bauer Hannze(251439322), Hadden Christ(2513
 
 ## SETUP
 
-Download the notebook and all the data in the data/Readme.md. Make sure to run all dependencies, this can be found in requirements.txt. 
+Download the notebook and all the data in the data/Readme.md. Make sure to download all dependencies, this can be found in requirements.txt. 
 
 ## Exact Run Order
 
