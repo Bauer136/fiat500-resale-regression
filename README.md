@@ -26,5 +26,10 @@ That should complete the entire run through
 
 It varies from computer to computer, however the average runtime was around 5 minutes. This is also assuming it's run all at once, and not run in separate intervals. 
 
+Gen AI Disclosure — ChatGPT was used to assist with our report organization and editing. We were still responsible for verifying and ensuring the accuracy of the submitted work. 
 
-
+REFERENCES 
+[1] Paolocons, “Another Dataset on Used Fiat 500 (1538 Rows),” Kaggle, 2020. [Online]. Available: https://www.kaggle.com/datasets/paolocons/another-fiat-500-dataset-1538-rows 
+[2] L. Breiman, “Random Forests,” Machine Learning, vol. 45, pp. 5–32, 2001, doi: 10.1023/A:1010933404324. 
+[3] T. Chen and C. Guestrin, “XGBoost: A Scalable Tree Boosting System,” in Proc. 22nd ACM SIGKDD, 2016, pp. 785–794, doi: 10.1145/2939672.2939785. 
+[4] F. Pedregosa et al., “Scikit-learn: Machine Learning in Python,” Journal of Machine Learning Research, vol. 12, pp. 2825–2830, 2011. 
