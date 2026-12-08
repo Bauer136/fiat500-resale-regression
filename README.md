@@ -10,7 +10,7 @@ Members: Daniel Giordano(251411924), Bauer Hannze(251439322), Hadden Christ(2513
 
 ##SETUP
 
-Download the notebook and the data 
+Download the notebook and all the data in the data/Readme.md
 
 ## Exact Run Order
 
