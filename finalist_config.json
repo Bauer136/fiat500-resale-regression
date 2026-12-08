@@ -1,0 +1,76 @@
+{
+  "finalist": "XGBoost (400 trees, lr=0.03, depth=6), tuned",
+  "hyperparameters": {
+    "n_estimators": 400,
+    "learning_rate": 0.03,
+    "max_depth": 6,
+    "subsample": 0.7,
+    "colsample_bytree": 1.0,
+    "min_child_weight": 5
+  },
+  "selection_rule": "lowest validation MAE; within EUR 10 -> fewer parameters",
+  "validation_metrics": {
+    "Val MAE (\u20ac)": 544.9015502929688,
+    "Val RMSE (\u20ac)": 779.6796617842484,
+    "Val R\u00b2": 0.8436011672019958
+  },
+  "features": [
+    "Engine Power",
+    "Age In Days",
+    "Kilometers",
+    "Previous Owners",
+    "Lat",
+    "Lon",
+    "Model_pop",
+    "Model_sport"
+  ],
+  "target": "Price",
+  "seed": 42,
+  "split_rows": {
+    "train": 1064,
+    "validation": 228,
+    "test": 228
+  },
+  "train_ranges": {
+    "Engine Power": [
+      51.0,
+      77.0
+    ],
+    "Age In Days": [
+      366.0,
+      4658.0
+    ],
+    "Kilometers": [
+      1232.0,
+      235000.0
+    ],
+    "Previous Owners": [
+      1.0,
+      4.0
+    ],
+    "Lat": [
+      36.855838775634766,
+      46.79201889038086
+    ],
+    "Lon": [
+      7.2453999519348145,
+      18.36552047729492
+    ],
+    "Model_pop": [
+      0.0,
+      1.0
+    ],
+    "Model_sport": [
+      0.0,
+      1.0
+    ]
+  },
+  "max_training_price": 11100.0,
+  "versions": {
+    "python": "3.13.16",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6"
+  }
+}
