@@ -8,9 +8,9 @@ Members: Daniel Giordano(251411924), Bauer Hannze(251439322), Hadden Christ(2513
 
 ## Dataset: The data was taken from dataset 11, from OpenML named Another-Dataset-on-used-Fiat-500. The dataset consist of 8 features(Price(target), model(Lounge,Pop,Sport), engine power, age in days, kilometers, previous owners, lat and lon). Link to Dataset: https://www.openml.org/search?type=data&sort=runs&id=46907 or check out data/README.md
 
-##SETUP
+## SETUP
 
-Download the notebook and all the data in the data/Readme.md
+Download the notebook and all the data in the data/Readme.md. Make sure to run all dependencies, this can be found in requirements.txt. 
 
 ## Exact Run Order
 
