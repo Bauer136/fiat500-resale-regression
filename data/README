@@ -1,0 +1,70 @@
+Dataset — Used Fiat 500 Resale Price Prediction
+This folder documents the dataset used by DS3000 Group 12 to predict the listed resale prices of used Fiat 500 vehicles. It contains instructions only; the original data file is not included in this repository.
+
+Source and attribution
+Dataset: Another Dataset on Used Fiat 500 (1538 Rows)
+Creator: Paolocons (Kaggle, 2020)
+Source: https://www.kaggle.com/datasets/paolocons/another-fiat-500-dataset-1538-rows
+Task: Regression — predict the vehicle's listed resale price in euros.
+Please cite the original dataset when using the data or reproducing the project. Check the source's current terms before redistributing the raw file; this repository does not redistribute it.
+
+Obtain and place the data
+Open the Kaggle dataset link above and download the dataset using Kaggle's download option. Sign in if required.
+
+Extract the download. Locate the original eight-column vehicle listing file used by the project.
+
+Save an unmodified copy of that data as properData.txt. The notebook expects a comma-separated file without a header row. If your downloaded file has a header row, use the correct headerless source file or adjust the notebook's pd.read_csv(...) call accordingly; do not silently treat the header as a vehicle record.
+
+For the supplied Google Colab notebook, upload properData.txt to this exact location in your Google Drive:
+
+My Drive/
+└── FiatFumblers/
+    └── properData.txt
+The notebook currently reads:
+
+from pathlib import Path
+car_path = Path('/content/drive/MyDrive/FiatFumblers/properData.txt')
+If running locally rather than in Colab, place the file at data/properData.txt and change the notebook's path to Path('data/properData.txt'). The Google Drive mount cell must also be skipped or adapted outside Colab.
+
+The file name properData.txt is the local name used in our notebook, not necessarily the original name of the file on Kaggle.
+
+Data schema
+The notebook loads the file with header=None and assigns these columns in this order:
+
+Column	Description	Role
+Model	Fiat 500 model variant (lounge, pop, or sport)	Categorical input
+Engine Power	Vehicle engine power	Numeric input
+Age In Days	Vehicle age in days	Numeric input
+Kilometers	Distance driven in kilometres	Numeric input
+Previous Owners	Number of previous owners	Numeric input
+Lat	Listing location latitude	Numeric input
+Lon	Listing location longitude	Numeric input
+Price	Listed resale price in euros	Prediction target
+Preprocessing and expected checks
+The project notebook performs the following steps:
+
+Reads the eight-column dataset with pd.read_csv(car_path, header=None, names=columns).
+Checks for missing values and exact duplicate rows.
+Drops duplicate rows before splitting the dataset.
+One-hot encodes Model, dropping the first category.
+Splits the cleaned data into 70% training / 15% validation / 15% testing, stratified by model variant with random seed 42.
+Fits any imputation/scaling steps inside training pipelines, without fitting preprocessing to validation or test data.
+For the dataset version analyzed by our group, the expected counts were:
+
+Check	Expected result
+Original listings	1,538
+Exact duplicate rows removed	18
+Listings after deduplication	1,520
+Missing values in the source used	0
+Training rows	1,064
+Validation rows	228
+Test rows	228
+These values help confirm that the correct source file was loaded. If they differ, investigate the source file or notebook preprocessing before comparing model results.
+
+Repository policy
+Do not commit the downloaded raw dataset here unless its distribution terms have been checked and redistribution is permitted.
+Do not upload private credentials, Kaggle API tokens, or personal Google Drive files.
+Keep the authoritative notebook and reproducibility instructions at the repository root.
+Use the project notebook to regenerate cleaned data, splits, figures, and metrics; do not substitute an externally produced results table for reproducible notebook output.
+Dataset reference
+Paolocons, Another Dataset on Used Fiat 500 (1538 Rows), Kaggle, 2020. https://www.kaggle.com/datasets/paolocons/another-fiat-500-dataset-1538-rows
