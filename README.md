@@ -22,5 +22,9 @@ For stage three, begin by running Final Comparison Table, Uncertainty, Failure R
 
 That should complete the entire run through
 
+## Expected Runtime
+
+It varies from computer to computer, however the average runtime was around 5 minutes. This is also assuming it's run all at once, and not run in separate intervals. 
+
 
 
